@@ -1,3 +1,25 @@
+# Data-Science-Interview-Questions-and-Answers-General-
+
+## Overview
+
+Reference collection of data science interview questions edited by Zhiqiang ZHONG.
+
+## Repository Structure
+
+Original question collection below.
+
+## Getting Started
+
+Inspect the source material and existing instructions. Execution and dependencies have not been independently verified in this documentation review.
+
+## Project Status and Limitations
+
+Third-party learning resource, not claimed as original authorship.
+
+## References and Attribution
+
+Original documentation is retained below as historical context, including original credits and reported results.
+
 Data-Science-Interview-Questions-and-Answers-General (Updating)
 ====================================================
 
@@ -1009,3 +1031,4 @@ The right answers will serve as a testament for your commitment to being a lifel
 [Rererence from Springbord](https://www.springboard.com/blog/machine-learning-interview-questions/?from=message&isappinstalled=0 "悬停显示")
 
 Reference: Deep Learning (Ian Goodfellow, Yoshua Bengio and Aaron Courville) -- MIT
+
